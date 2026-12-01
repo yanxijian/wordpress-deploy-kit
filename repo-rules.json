@@ -63,7 +63,7 @@
       "globs": [
         "*.md"
       ],
-      "pattern": "(\u00c3|\u00c2|\u00e2\u20ac|\u00ef\u00bc|\u00e3\u20ac)",
+      "pattern": "(Ã|Â|â€|ï¼|ã€)",
       "message": "mojibake: this file was rewritten through a wrong code page; re-save it as UTF-8"
     }
   ],
@@ -75,14 +75,14 @@
   "versions": [],
   "changelog": null,
   "required_files": [
-    "README.md",
-    "wp_deploy.sh",
-    "LICENSE",
-    "scripts/repo_rules.py",
     ".githooks/pre-commit",
-    "README.zh-CN.md",
+    "LICENSE",
+    "README.en.md",
     "README.ja.md",
-    "README.ko.md"
+    "README.ko.md",
+    "README.md",
+    "scripts/repo_rules.py",
+    "wp_deploy.sh"
   ],
   "markdown": {
     "globs": [
@@ -92,7 +92,7 @@
     "languages": {
       "default": "README.md",
       "variants": [
-        "README.zh-CN.md",
+        "README.en.md",
         "README.ja.md",
         "README.ko.md"
       ],
@@ -116,7 +116,7 @@
   "readme_badges": {
     "files": [
       "README.md",
-      "README.zh-CN.md",
+      "README.en.md",
       "README.ja.md",
       "README.ko.md"
     ],
@@ -127,8 +127,8 @@
     ]
   },
   "about": {
-    "description": "One-click WordPress deployment on Ubuntu (Nginx + MariaDB + PHP-FPM + Let's Encrypt HTTPS); single-file, rerun-safe | 在 Ubuntu 上一键部署 WordPress 生产站点（Nginx + MariaDB + PHP-FPM + Let's Encrypt HTTPS），单文件脚本、幂等可重跑",
-    "order": "en-zh"
+    "description": "在 Ubuntu 上一键部署 WordPress 生产站点（Nginx + MariaDB + PHP-FPM + Let's Encrypt HTTPS），单文件脚本、幂等可重跑 | One-click WordPress deployment on Ubuntu (Nginx + MariaDB + PHP-FPM + Let's Encrypt HTTPS); single-file, rerun-safe",
+    "order": "zh-en"
   },
   "actions": {
     "require": {
